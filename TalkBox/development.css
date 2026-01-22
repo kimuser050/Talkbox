@@ -1,0 +1,47 @@
+.list > button{
+    background-color:white;
+    color: black;
+    width: 200px;
+    height: 50px;
+    border-radius: 15px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.list > button:hover{
+    background-color: rgb(94, 176, 113);
+    color: white;
+}
+.box input,
+.box textarea {
+    display: block;    
+    width: 100%;
+    max-width: 200px;   
+    margin-bottom: 5px;
+}
+.box textarea {
+    height: 100px;
+    resize: none;
+}
+.box > button {
+    background-color: rgb(46, 52, 50);
+    color: azure;
+    border-radius: 15px;
+}
+.box > button:hover {
+    background-color: rgb(155, 207, 190);
+
+}
+/* 등록하기 */
+.fox input,
+.fox textarea {
+    display: block;    
+    width: 100%;
+    max-width: 200px;   
+    margin-bottom: 5px;
+}
+.fox textarea {
+    height: 57px;
+    resize: none;
+}
+
